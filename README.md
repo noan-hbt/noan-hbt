@@ -2,6 +2,8 @@
 
 <img src="assets/title-projects.png" alt="Projects" width="100%">
 
+<a href="https://github.com/noan-hbt/m2x"><img src="assets/project-m2x.jpg" alt="M2X. An autonomous Minecraft 1.21.11 agent driven by a 3B LLM, a <0.5 ms Rust simulator, Dynamic GBNF, and Dream-Before-Act. Python, Rust, PyTorch, llama.cpp." width="100%"></a>
+
 <a href="https://github.com/noan-hbt/orion"><img src="assets/project-orion.jpg" alt="Orion. An always-on personal agent on your own server. Python 3.12, Starlette, Playwright." width="100%"></a>
 
 <a href="https://github.com/noan-hbt/rbx-studio-plus"><img src="assets/project-rbx-studio-plus.jpg" alt="rbx-studio-plus. The Roblox Studio MCP server built for coding agents. TypeScript, Node 20, MCP." width="100%"></a>
@@ -14,7 +16,8 @@
 
 | | |
 |---|---|
-| **Languages** | `Python` `TypeScript` `Luau` `PowerShell` |
+| **Languages** | `Python` `Rust` `TypeScript` `Luau` `PowerShell` |
+| **ML & Systems** | `PyTorch` `llama.cpp` `CUDA` `LoRA` `RL` |
 | **Agents** | `MCP` `Claude Code` `Playwright` |
 | **Backend** | `Starlette` `httpx` `Pydantic` |
 | **Deployment** | `Linux` `Docker` `Railway` |
