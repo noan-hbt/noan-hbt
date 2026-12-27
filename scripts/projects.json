@@ -3,7 +3,7 @@
     "slug": "m2x",
     "repo": "m2x",
     "name": "M2X",
-    "text": "An autonomous Minecraft 1.21.11 agent driven by a 3B LLM, a <0.5 ms Rust simulator, Dynamic GBNF, and Dream-Before-Act.",
+    "text": "An in-house 3B model trained to play Minecraft 1.21.11 in real time, with a <0.5 ms Rust simulator, Dynamic GBNF, and Dream-Before-Act.",
     "stack": [
       "Python",
       "Rust",

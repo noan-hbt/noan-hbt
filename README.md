@@ -2,7 +2,7 @@
 
 <img src="assets/title-projects.png" alt="Projects" width="100%">
 
-<a href="https://github.com/noan-hbt/m2x"><img src="assets/project-m2x.jpg" alt="M2X. An autonomous Minecraft 1.21.11 agent driven by a 3B LLM, a <0.5 ms Rust simulator, Dynamic GBNF, and Dream-Before-Act. Python, Rust, PyTorch, llama.cpp." width="100%"></a>
+<a href="https://github.com/noan-hbt/m2x"><img src="assets/project-m2x.jpg" alt="M2X. An in-house 3B model trained to play Minecraft 1.21.11 in real time, with a <0.5 ms Rust simulator, Dynamic GBNF, and Dream-Before-Act. Python, Rust, PyTorch, llama.cpp." width="100%"></a>
 
 <a href="https://github.com/noan-hbt/orion"><img src="assets/project-orion.jpg" alt="Orion. An always-on personal agent on your own server. Python 3.12, Starlette, Playwright." width="100%"></a>
 
