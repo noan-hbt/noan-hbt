@@ -1,25 +1,30 @@
-<img src="assets/banner.jpg" alt="Noan Herbeth. I build things. Mostly software, mostly at night." width="100%">
+<img src=".github/cover.webp" width="100%" alt="A telescope and a workbench overlooking the city at sunset">
 
-<img src="assets/title-projects.png" alt="Projects" width="100%">
+# Noan Herbeth
 
-<a href="https://github.com/noan-hbt/m2x"><img src="assets/project-m2x.jpg" alt="M2X. An in-house 3B model trained to play Minecraft 1.21.11 in real time, with a <0.5 ms Rust simulator, Dynamic GBNF, and Dream-Before-Act. Python, Rust, PyTorch, llama.cpp." width="100%"></a>
+I build AI agents and the tools I use to test them. Minecraft is where I explore how models make decisions. Roblox Studio is where I work on giving coding agents a shorter feedback loop.
 
-<a href="https://github.com/noan-hbt/orion"><img src="assets/project-orion.jpg" alt="Orion. An always-on personal agent on your own server. Python 3.12, Starlette, Playwright." width="100%"></a>
+[Portfolio](https://noanherbeth.fr) · [Games](https://games.noanherbeth.fr) · [All repositories](https://github.com/noan-hbt?tab=repositories)
 
-<a href="https://github.com/noan-hbt/rbx-studio-plus"><img src="assets/project-rbx-studio-plus.jpg" alt="rbx-studio-plus. The Roblox Studio MCP server built for coding agents. TypeScript, Node 20, MCP." width="100%"></a>
+## Selected projects
 
-<a href="https://github.com/noan-hbt/vintify"><img src="assets/project-vintify.jpg" alt="Vintify. A typed Python client for Vinted's API, with a Discord alert bot. Python, Discord, Railway." width="100%"></a>
+### [M2X](https://github.com/noan-hbt/m2x)
+Can a 3B model play Minecraft in real time? I use a Rust simulator to test decisions before the agent acts in the game.
 
-<a href="https://github.com/noan-hbt/claude-plugins"><img src="assets/project-claude-plugins.jpg" alt="claude-plugins. My Claude Code extensions: a usage status line and a plugin marketplace." width="100%"></a>
+[Explore the architecture](https://github.com/noan-hbt/m2x#architecture) · [See the benchmarks](https://github.com/noan-hbt/m2x#résultats--frontier-board)
 
-<img src="assets/title-toolbox.png" alt="Toolbox" width="100%">
+### [Orion](https://github.com/noan-hbt/orion)
+A personal assistant that runs on your own server. You decide which actions it can take.
 
-| | |
-|---|---|
-| **Languages** | `Python` `Rust` `TypeScript` `Luau` `PowerShell` |
-| **ML & Systems** | `PyTorch` `llama.cpp` `CUDA` `LoRA` `RL` |
-| **Agents** | `MCP` `Claude Code` `Playwright` |
-| **Backend** | `Starlette` `httpx` `Pydantic` |
-| **Deployment** | `Linux` `Docker` `Railway` |
+[How it works](https://github.com/noan-hbt/orion#what-it-does) · [Deployment guide](https://github.com/noan-hbt/orion#deploy-on-a-server)
 
-<img src="assets/footer.png" alt="Noan Herbeth." width="100%">
+### [Roblox Studio Plus](https://github.com/noan-hbt/rbx-studio-plus)
+An MCP server that lets a coding agent edit scripts, run Luau and check the result in a playtest.
+
+## More from the workshop
+
+| Project | What it does |
+| --- | --- |
+| [MineGPT](https://github.com/noan-hbt/MineGPT) | Splits planning and movement between small local models in Minecraft. |
+| [Claude plugins](https://github.com/noan-hbt/claude-plugins) | Keeps my Claude Code tools and status line in sync. |
+| [Vintify](https://github.com/noan-hbt/vintify) | Tracks Vinted listings and sends price alerts to Discord. |
