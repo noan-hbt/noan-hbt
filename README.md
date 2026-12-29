@@ -1,30 +1,32 @@
-<img src=".github/cover.webp" width="100%" alt="A telescope and a workbench overlooking the city at sunset">
+<img src="galerie/atelier.webp" width="100%" alt="Noan Herbeth, l’atelier sur les toits">
 
-# Noan Herbeth
+<p align="center">
+  <a href="https://noanherbeth.fr">Mon site</a>　✦　<a href="https://games.noanherbeth.fr">Mes jeux</a>　✦　<a href="https://github.com/noan-hbt?tab=repositories">Tous mes dépôts</a>
+</p>
 
-I build AI agents and the tools I use to test them. Minecraft is where I explore how models make decisions. Roblox Studio is where I work on giving coding agents a shorter feedback loop.
+**Combien de cerveaux faut-il pour casser un bloc de terre ?** J’essaie encore de trancher. Dans Minecraft, je teste deux façons de faire jouer une IA. Hors du jeu, je code des outils pour mon quotidien.
 
-[Portfolio](https://noanherbeth.fr) · [Games](https://games.noanherbeth.fr) · [All repositories](https://github.com/noan-hbt?tab=repositories)
+<a href="https://github.com/noan-hbt/m2x"><img width="100%" src="galerie/m2x.webp" alt="Un robot franchit un pont au-dessus d’une vallée de blocs"></a>
 
-## Selected projects
+### 01　[M2X](https://github.com/noan-hbt/m2x) · Le saut
 
-### [M2X](https://github.com/noan-hbt/m2x)
-Can a 3B model play Minecraft in real time? I use a Rust simulator to test decisions before the agent acts in the game.
+Un pont, un trou, une seconde pour décider. J’entraîne un modèle de 3 milliards de paramètres à jouer à Minecraft en temps réel. Pour tester ses réflexes, j’ai construit un simulateur en Rust.
 
-[Explore the architecture](https://github.com/noan-hbt/m2x#architecture) · [See the benchmarks](https://github.com/noan-hbt/m2x#résultats--frontier-board)
+<a href="https://github.com/noan-hbt/MineGPT"><img width="100%" src="galerie/MineGPT.webp" alt="Deux robots se partagent le plan et la pioche dans une mine"></a>
 
-### [Orion](https://github.com/noan-hbt/orion)
-A personal assistant that runs on your own server. You decide which actions it can take.
+### 02　[MineGPT](https://github.com/noan-hbt/MineGPT) · La mine
 
-[How it works](https://github.com/noan-hbt/orion#what-it-does) · [Deployment guide](https://github.com/noan-hbt/orion#deploy-on-a-server)
+Et si on confiait la pioche et le plan à deux cerveaux différents ? Dans MineGPT, un modèle choisit la prochaine étape et l’autre s’occupe des gestes. Les deux tournent en local.
 
-### [Roblox Studio Plus](https://github.com/noan-hbt/rbx-studio-plus)
-An MCP server that lets a coding agent edit scripts, run Luau and check the result in a playtest.
+<a href="https://github.com/noan-hbt/orion"><img width="100%" src="galerie/orion.webp" alt="Un radiotélescope et un chalet sous une aurore boréale"></a>
 
-## More from the workshop
+### 03　[Orion](https://github.com/noan-hbt/orion) · L’observatoire
 
-| Project | What it does |
-| --- | --- |
-| [MineGPT](https://github.com/noan-hbt/MineGPT) | Splits planning and movement between small local models in Minecraft. |
-| [Claude plugins](https://github.com/noan-hbt/claude-plugins) | Keeps my Claude Code tools and status line in sync. |
-| [Vintify](https://github.com/noan-hbt/vintify) | Tracks Vinted listings and sends price alerts to Discord. |
+J’héberge mon assistant sur mon propre serveur. Je lui laisse préparer les actions et je garde le dernier mot avant qu’il agisse en mon nom.
+
+<a href="https://github.com/noan-hbt/vintify"><img width="100%" src="galerie/vintify.webp" alt="La vitrine d’une friperie au bord de l’eau"></a>
+
+### 04　[Vintify](https://github.com/noan-hbt/vintify) · La friperie
+
+Une veste me plaît, son prix un peu moins. Avec Vintify, je peux suivre l’annonce sur Vinted et recevoir une alerte sur Discord quand le prix baisse.
+
